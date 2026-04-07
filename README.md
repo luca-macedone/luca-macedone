@@ -25,10 +25,10 @@ I'm <span style="text-decoration: underline;
 <h4 align="center">Web-Development used technologies 💻</h4>
 <p align="center">
   <div align="center">
-    <img src="https://skillicons.dev/icons?i=vscode,html,css,bootstrap,js,ts,vue,vite,scss,php,laravel,java,spring,tailwind,git,docker,github,postman,stackoverflow,angular,react,next,redux,cs,dotnet,&perline=10">
+    <img src="https://skillicons.dev/icons?i=vscode,html,css,scss,js,ts,react,vue,angular,vite,nodejs,cs,dotnet,laravel,php,visualstudio,vscode,mysql,postgresql,docker,npm,pnpm,git&perline=10">
   </div>
 </p>
-<h4 align="center">Some stats about me 📈</h4>
+<!-- <h4 align="center">Some stats about me 📈</h4>
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats" style="text-decoration: none;">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luca-macedone&&layout=donut&theme=transparent&text_color=F2F0FA&hide_border=true">
@@ -36,7 +36,7 @@ I'm <span style="text-decoration: underline;
   <a href="https://github.com/anuraghazra/github-readme-stats" style="text-decoration: none;">
     <img src="https://github-readme-stats.vercel.app/api?username=luca-macedone&hide=stars&count_private=true&show_icons=true&theme=transparent&text_color=F2F0FA&hide_border=true">
   </a>
-</p>
+</p> -->
 <h2 align="center">How to reach me</h2>
 <h4 align="center">🔗 Linkedin & <span style="text-decoration: underline;
     text-decoration-style: wavy;
