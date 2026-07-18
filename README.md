@@ -25,7 +25,7 @@ I'm <span style="text-decoration: underline;
 <h4 align="center">Web-Development used technologies 💻</h4>
 <p align="center">
   <div align="center">
-    <img src="https://skillicons.dev/icons?i=vscode,html,css,scss,js,ts,react,vue,angular,vite,nodejs,cs,dotnet,laravel,php,visualstudio,vscode,mysql,postgresql,docker,npm,pnpm,git&perline=10">
+    <img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,react,vue,angular,vite,nodejs,cs,dotnet,laravel,php,visualstudio,vscode,mysql,postgresql,docker,npm,pnpm,git&perline=10">
   </div>
 </p>
 <!-- <h4 align="center">Some stats about me 📈</h4>
