@@ -46,9 +46,12 @@ I'm <span style="text-decoration: underline;
     <a href="https://www.linkedin.com/in/luca-macedone/" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=linkedin">
     </a>
-    <a href="https://lucamacedone.com" style="margin-left: 10px; text-decoration: none;">
+    
+    <!-- site
+    <a href="" style="margin-left: 10px; text-decoration: none;">
         <img src="icon.png">
     </a>
+    -->
 </p>
 
 <!--
